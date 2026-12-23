@@ -1,7 +1,7 @@
 """Upwork scraper API: Scrapy spider example.
 
 Runs DataGuru's Upwork APIs and prints the JSON they return:
-  - Upwork Freelancer Search: $0.0012 per successful request ($1.20 per 1,000)
+  - Upwork Freelancer Search: $0.025 per request ($25.00 per 1,000)
   - Upwork Freelancer Details: $0.0022 per successful request ($2.20 per 1,000)
 
 Setup:

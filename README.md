@@ -2,14 +2,14 @@
 
 Scrape Upwork with a JSON API. This repo has working Python examples for DataGuru's Upwork scraper APIs: Upwork Freelancer Search and Upwork Freelancer Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.004 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Upwork APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Upwork Freelancer Search](#upwork-freelancer-search) | Search Upwork freelancers by skill or keyword and get matching talent with names, titles, hourly rates, Job Success Scores, badges, earnings, locations, skills and profile links. | $0.025 | [https://dataguru.cc/apis/upwork-freelancer-search/](https://dataguru.cc/apis/upwork-freelancer-search/) |
-| [Upwork Freelancer Details](#upwork-freelancer-details) | Get an Upwork freelancer's public profile from its URL, including title, overview, hourly rate, Job Success Score, rating, hours and jobs worked, skills, agencies, portfolio and recent work history with client feedback. | $0.0022 | [https://dataguru.cc/apis/upwork-freelancer-details/](https://dataguru.cc/apis/upwork-freelancer-details/) |
+| [Upwork Freelancer Search](#upwork-freelancer-search) | Search Upwork freelancers by skill or keyword and get matching talent with names, titles, hourly rates, Job Success Scores, badges, earnings, locations, skills and profile links. | $0.004 | [https://dataguru.cc/apis/upwork-freelancer-search/](https://dataguru.cc/apis/upwork-freelancer-search/) |
+| [Upwork Freelancer Details](#upwork-freelancer-details) | Get an Upwork freelancer's public profile from its URL, including title, overview, hourly rate, Job Success Score, rating, hours and jobs worked, skills, agencies, portfolio and recent work history with client feedback. | $0.0045 | [https://dataguru.cc/apis/upwork-freelancer-details/](https://dataguru.cc/apis/upwork-freelancer-details/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search Upwork freelancers by skill or keyword and get matching talent with names, titles, hourly rates, Job Success Scores, badges, earnings, locations, skills and profile links.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/upwork/freelancers/search`
-- Price: $0.025 per request ($25.00 per 1,000)
+- Price: $0.004 per request ($4.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/upwork-freelancer-search/
 - Documentation: https://dataguru.cc/documentation/upwork-freelancer-search/
@@ -210,7 +210,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get an Upwork freelancer's public profile from its URL, including title, overview, hourly rate, Job Success Score, rating, hours and jobs worked, skills, agencies, portfolio and recent work history with client feedback.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/upwork/freelancers/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0045 per successful request ($4.50 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/upwork-freelancer-details/
 - Documentation: https://dataguru.cc/documentation/upwork-freelancer-details/

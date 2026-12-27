@@ -45,7 +45,7 @@ Search Upwork freelancers by skill or keyword and get matching talent with names
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/upwork/freelancers/search`
 - Price: $0.004 per request ($4.00 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/upwork-freelancer-search/
 - Documentation: https://dataguru.cc/documentation/upwork-freelancer-search/
 
@@ -211,7 +211,7 @@ Get an Upwork freelancer's public profile from its URL, including title, overvie
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/upwork/freelancers/details`
 - Price: $0.0045 per successful request ($4.50 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/upwork-freelancer-details/
 - Documentation: https://dataguru.cc/documentation/upwork-freelancer-details/
 
